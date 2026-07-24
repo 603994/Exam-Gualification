@@ -1,0 +1,15 @@
+/workspaces/Exam-Gualification/StudentExamQualification/bin/Debug/net10.0/StudentExamQualification
+/workspaces/Exam-Gualification/StudentExamQualification/bin/Debug/net10.0/StudentExamQualification.deps.json
+/workspaces/Exam-Gualification/StudentExamQualification/bin/Debug/net10.0/StudentExamQualification.runtimeconfig.json
+/workspaces/Exam-Gualification/StudentExamQualification/bin/Debug/net10.0/StudentExamQualification.dll
+/workspaces/Exam-Gualification/StudentExamQualification/bin/Debug/net10.0/StudentExamQualification.pdb
+/workspaces/Exam-Gualification/StudentExamQualification/obj/Debug/net10.0/StudentExamQualification.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Exam-Gualification/StudentExamQualification/obj/Debug/net10.0/StudentExamQualification.AssemblyInfoInputs.cache
+/workspaces/Exam-Gualification/StudentExamQualification/obj/Debug/net10.0/StudentExamQualification.AssemblyInfo.cs
+/workspaces/Exam-Gualification/StudentExamQualification/obj/Debug/net10.0/StudentExamQualification.csproj.CoreCompileInputs.cache
+/workspaces/Exam-Gualification/StudentExamQualification/obj/Debug/net10.0/StudentExamQualification.sourcelink.json
+/workspaces/Exam-Gualification/StudentExamQualification/obj/Debug/net10.0/StudentExamQualification.dll
+/workspaces/Exam-Gualification/StudentExamQualification/obj/Debug/net10.0/refint/StudentExamQualification.dll
+/workspaces/Exam-Gualification/StudentExamQualification/obj/Debug/net10.0/StudentExamQualification.pdb
+/workspaces/Exam-Gualification/StudentExamQualification/obj/Debug/net10.0/StudentExamQualification.genruntimeconfig.cache
+/workspaces/Exam-Gualification/StudentExamQualification/obj/Debug/net10.0/ref/StudentExamQualification.dll
